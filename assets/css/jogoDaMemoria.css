@@ -1,0 +1,154 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.container{
+    width:100%;
+    max-width:950px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    padding:30px;
+    text-align:center;
+    color:white;
+    box-shadow:0 8px 25px rgba(0,0,0,.2);
+    animation:fadeIn 1.2s ease;
+}
+
+h1{
+    margin-bottom:15px;
+}
+
+p{
+    margin-bottom:15px;
+}
+
+#tentativas{
+    font-size:18px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+    margin-top:20px;
+}
+
+.card{
+    height:120px;
+    perspective:1000px;
+    cursor:pointer;
+}
+
+.inner{
+    width:100%;
+    height:100%;
+    position:relative;
+    transition:transform .6s;
+    transform-style:preserve-3d;
+}
+
+.card.flip .inner{
+    transform:rotateY(180deg);
+}
+
+.front,
+.back{
+    position:absolute;
+    width:100%;
+    height:100%;
+    border-radius:15px;
+    backface-visibility:hidden;
+}
+
+.front{
+    background:rgba(255,255,255,.25);
+    border:2px solid rgba(255,255,255,.2);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:40px;
+}
+
+.back{
+    transform:rotateY(180deg);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:rgba(255,255,255,.15);
+    overflow:hidden;
+}
+
+.back img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+}
+
+.sucesso{
+    display:none;
+    margin-top:25px;
+    font-size:24px;
+    font-weight:bold;
+    animation:pulse 1s infinite;
+}
+
+#continueBtn{
+    display:none;
+    margin-top:20px;
+    padding:15px 35px;
+    border:none;
+    border-radius:12px;
+    background:white;
+    color:#ff4d88;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#continueBtn:hover{
+    transform:scale(1.05);
+}
+
+@keyframes pulse{
+    50%{
+        transform:scale(1.05);
+    }
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@media(max-width:700px){
+
+    .grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+    .card{
+        height:100px;
+    }
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nosso Álbum ❤️</title>
+<link rel="stylesheet" href="assets/css/albumDeMemorias.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>❤️ Nosso Álbum de Memórias ❤️</h1>
+
+    <p class="subtitulo">
+        Algumas lembranças merecem ser revisitadas.
+        <br><br>
+        Clique nas fotos para relembrar alguns dos momentos mais especiais da nossa história. ❤️
+    </p>
+
+    <div class="contador">
+        Fotos exploradas:
+        <span id="contador">0</span>/6
+    </div>
+
+    <br>
+
+    <div class="galeria">
+
+        <div class="polaroid" onclick="abrirFoto(0)">
+            <img src="assets/img/albumDeMemorias/foto1.png" alt="">
+        </div>
+
+        <div class="polaroid" onclick="abrirFoto(1)">
+            <img src="assets/img/albumDeMemorias/foto2.jpeg" alt="">
+        </div>
+
+        <div class="polaroid" onclick="abrirFoto(2)">
+            <img src="assets/img/albumDeMemorias/foto3.jpeg" alt="">
+        </div>
+
+        <div class="polaroid" onclick="abrirFoto(3)">
+            <img src="assets/img/albumDeMemorias/foto4.png" alt="">
+        </div>
+
+        <div class="polaroid" onclick="abrirFoto(4)">
+            <img src="assets/img/albumDeMemorias/foto5.jpeg" alt="">
+        </div>
+
+        <div class="polaroid" onclick="abrirFoto(5)">
+            <img src="assets/img/albumDeMemorias/foto6.jpeg" alt="">
+        </div>
+
+    </div>
+
+    <div id="final">
+
+        <h2>
+            ❤️ Você desbloqueou todas as nossas lembranças ❤️
+        </h2>
+
+        <p>
+            Ainda existe uma coisa que eu queria te dizer...
+        </p>
+
+        <button
+            id="continuar"
+            onclick="window.location.href='carta.html'">
+            Ler uma mensagem ❤️
+        </button>
+
+    </div>
+
+</div>
+
+<div class="modal" id="modal">
+
+    <span class="fechar" onclick="fecharModal()">
+        &times;
+    </span>
+
+    <div class="modal-content">
+
+        <img id="fotoGrande" src="">
+
+        <p id="descricao"></p>
+
+    </div>
+
+</div>
+
+<script src="assets/js/albumDeMemorias.js"></script>
+</body>
+</html>

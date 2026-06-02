@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nossa História ❤️</title>
+<link rel="stylesheet" href="assets/css/contador.css">
+
+</head>
+<body>
+
+<!-- Música opcional -->
+<audio autoplay loop>
+    <source src="assets/audio/nossa-musica.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+    <h1>❤️ Nossa História ❤️</h1>
+
+    <p class="frase">
+        Você encontrou todas as nossas lembranças...
+        <br><br>
+        Mas sabe há quanto tempo estamos construindo essa história?
+    </p>
+
+    <div class="contador">
+
+        <div class="bloco">
+            <div class="numero" id="dias">0</div>
+            <div class="label">Dias</div>
+        </div>
+
+        <div class="bloco">
+            <div class="numero" id="horas">0</div>
+            <div class="label">Horas</div>
+        </div>
+
+        <div class="bloco">
+            <div class="numero" id="minutos">0</div>
+            <div class="label">Minutos</div>
+        </div>
+
+        <div class="bloco">
+            <div class="numero" id="segundos">0</div>
+            <div class="label">Segundos</div>
+        </div>
+
+    </div>
+
+    <p>
+        E cada segundo ao seu lado valeu a pena ❤️
+    </p>
+
+    <div class="pergunta">
+        Qual foi o lugar do nosso primeiro encontro?
+    </div>
+
+    <input
+        type="text"
+        id="resposta"
+        placeholder="Digite sua resposta"
+    >
+
+    <br>
+
+    <button id="btnConfirmar" onclick="verificarResposta()">
+        Confirmar
+    </button>
+
+    <div id="erro">
+        Hmmm... tenta lembrar daquele dia especial 😘
+    </div>
+
+    <div id="acerto">
+        ❤️ Acertou! Eu sabia que você lembraria. ❤️
+    </div>
+
+    <button
+        id="continuar"
+        onclick="window.location.href='quiz.html'">
+        Continuar ❤️
+    </button>
+
+</div>
+
+<script src="assets/js/contador.js"></script>
+</body>
+</html>
